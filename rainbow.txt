@@ -3,3 +3,5 @@ ornage
 yellow
 Green
 Blue
+indio
+voilet
