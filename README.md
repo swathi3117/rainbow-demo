@@ -1,3 +1,3 @@
 # rainbow project
-a collaborative git learning project.
+A collaborative Git project for MCA students.
 this project demonstrates distributed version control.
