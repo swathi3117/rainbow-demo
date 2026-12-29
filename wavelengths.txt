@@ -7,3 +7,4 @@ green : 495-570 nm
 blue : 450-495 nm
 indigo : 425-450 nm
 violet : 380-425 nm
+Note: Wavelength ranges are approximat.
